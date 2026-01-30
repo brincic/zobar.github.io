@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="sl-SI">
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <title>naslov</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">
+      <a href="index.html#">
+        <img src="zobar.jpg" alt="Zobar Logo" />
+      </a>
+    </div>
+    <nav>
+      <a href="#">Domov</a>
+      <a href="#storitve">Storitve</a>
+      <a href="#o-nas">O nas</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+<section class="hero">
+  <h1>Vaš lep nasmeh se začne tukaj.</h1>
+
+  <button type="button" class="button" onclick="openPopup()">
+    Pišite nam
+  </button>
+
+  <!-- Popup -->
+  <div id="popup" class="popup">
+    <div class="popup-content">
+      <span class="close" onclick="closePopup()">&times;</span>
+
+      <form id="contact-form" class="form">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="email" name="email" placeholder="Email" required>
+
+        <label for="appointment">Izberi datum in uro:</label>
+        <input type="datetime-local" name="appointment" id="appointment" required>
+
+        <textarea name="description" placeholder="Komentar" required></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+
+      <p id="sent" style="display:none;">Sporočilo poslano ✔</p>
+    </div>
+  </div>
+</section>
+
+
+  <section id="storitve">
+    <h2>Storitve</h2>
+    <div class="storitve">
+      <div class="storitve-left">
+        <p>
+          Naša ordinacija nudi celovito zobozdravstveno oskrbo za paciente vseh starosti. Vključuje preventivne preglede, endodontske posege, protetične rešitve, ortodontske posege in estetske korekcije. Posegi se izvajajo z uporabo sodobne tehnologije in ob upoštevanju najvišjih higienskih standardov. Individualni načrt zdravljenja zagotavlja optimalno kombinacijo funkcionalnosti, estetike in dolgoročne vzdržljivosti. Naš cilj je zagotavljanje kakovostne, strokovne in varne zobozdravstvene oskrbe.
+        </p>
+      </div>
+      <div class="storitve-right">
+        <img src="slika2.webp" alt="storitve">
+        <p>Cene so simbolične.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="o-nas">
+    <h2>O nas</h2>
+    <div>
+      <img src="slika6.webp" alt="o-nas"> 
+    </div>
+    <p>Zobar zobozdravništvo je sodobna zobozdravstvena ordinacija, kjer na prvo mesto postavljamo zdravje, udobje in zadovoljstvo naših pacientov. Z dolgoletnimi izkušnjami, strokovnim znanjem in individualnim pristopom skrbimo za lepe in zdrave nasmehe vseh generacij.</p>
+  </section>
+
+  <section id="kontakt">
+    <h2>Kontakt</h2>
+    <p>Email: info@zobar.com</p>
+    <p>Tel: 067 418 564</p>
+    <p>Naslov: Šaleška 10a, 3320 Velenje</p>
+    <p>Delovni čas: Pon - Pet, 8.00 - 16.00 </p>
+    <p>Pišite nam, ter si zagotovite termin, kar preko gumba na začetni strani. </p>
+  </section>
+
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.emailjs.com/sdk/3.2.0/email.min.js"></script>
+
+  <!-- Initialize EmailJS with public key -->
+  <script>
+    emailjs.init("jsHy7OI6vDUQVNJ_E"); // Replace with your public key
+  </script>
+
+  <!-- Custom JS -->
+  <script src="js.js"></script>
+
+<script>
+function openPopup() {
+  document.getElementById("popup").style.display = "block";
+}
+
+function closePopup() {
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+
+
+</body>
+</html>

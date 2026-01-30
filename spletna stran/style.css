@@ -1,0 +1,432 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 70px;
+    background: rgb(255, 255, 255); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 px;
+    color: white;
+    z-index: 10;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+/* Logo in navbar */
+.navbar .logo img {
+    height: 50px;      /* fits nicely inside 70px navbar */
+    width: auto;       /* keeps the aspect ratio */
+}
+
+/* Navbar links */
+.navbar nav a {
+    color: rgb(47, 0, 255);           /* white links */
+    margin-right: 80px;
+    text-decoration: none;
+    font-weight: bold;
+    font-family: Arial;
+    transition: 0.2s ease-in-out;
+    font-size: 1.2rem;
+}
+.navbar nav a:hover{
+    color: #250059;
+}
+
+.navbar nav a:hover {
+    text-decoration: rgb(43, 0, 255);
+}
+
+/* Hero section */
+.hero {
+    height: 100vh;
+     background-image: linear-gradient(rgba(59, 10, 10, 0.6), rgba(14, 40, 77, 0.99)), url("slika1.jpg");
+    
+    background-size: cover;
+    background-position: top;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: rgb(255, 255, 255);
+
+    padding: 100px;
+    margin-top: 70px; /* to avoid hiding behind fixed navbar */
+}
+
+
+.hero h1 {
+    font-size: 1.9rem;
+    margin-top: 300px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.hero button {
+    padding: 8px 45px;
+    font-size: 1rem;
+    border: none;
+    background: #0023e8;
+    color: rgb(255, 255, 255);
+    cursor: pointer;
+    border-radius: 3px;
+    margin-top: 10px;
+}
+
+.hero button:hover {
+    background: #001359;
+}
+
+/* Basic spacing for page sections */
+section {
+    padding: 120px 40px;
+}
+
+/* Offset anchor scroll for fixed navbar */
+section[id] {
+    scroll-margin-top: 90px;
+}
+
+@media (max-width: 768px) {
+    .storitve {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+#storitve h2 {
+    font-size: 2.5rem;  /* povečaš naslov, npr. 2.5rem ali 40px */
+    font-weight: 700;   /* debelejši napis */
+    margin-bottom: 20px; /* prostor pod naslovom */
+    color: #ffffff;      /* barva po želji */
+}
+
+.storitve {
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    padding: 40px 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.storitve-left {
+    transform: translateX(-100px);
+    flex: 1;
+    max-width: 600px;
+    font-size: 1.5rem;
+    line-height: 1.7;
+    color: #ffffff;
+    margin: left;
+    text-align: left;
+    
+}
+
+.storitve-right {
+    width: 500px;
+    max-width: 75%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.storitve-right img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.storitve-right p {
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .storitve {
+        flex-direction: column;
+        padding: 20px 20px;
+        max-width: 100%;
+        gap: 20px;
+    }
+
+    .storitve-left,
+    .storitve-right {
+        max-width: 100%;
+        width: 100%;
+        text-align: center;
+    }
+}
+
+#storitve {
+    position: relative;              /* needed for layering content */
+    background-image: url('slika4.jpg'); /* your background image */
+    background-size: cover;          /* covers entire section */
+    background-position: center;     /* center the image */
+    background-repeat: no-repeat;
+    padding: 80px 40px;              /* keep spacing for content */
+    color: white;                     /* optional: text color for contrast */
+}
+
+/* Optional: add a semi-transparent overlay */
+#storitve::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(54, 43, 205, 0.6), rgba(83, 47, 228, 0.6)), url("slika4.jpg");
+    z-index: 1;
+}
+
+/* Make the content appear above the overlay */
+.storitve-left,
+.storitve-right,
+#storitve h2,
+#storitve p {
+    position: relative;
+    z-index: 2;
+}
+
+
+#storitve {
+    position: relative;              /* needed for layering content */
+    background-image: url('slika4.jpg'); /* your background image */
+    background-size: cover;          /* covers entire section */
+    background-position: center;     /* center the image */
+    background-repeat: no-repeat;
+    padding: 80px 40px;              /* keep spacing for content */
+    color: white;                     /* optional: text color for contrast */
+}
+
+/* Optional: add a semi-transparent overlay */
+#storitve::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: linear-gradient(rgba(14, 40, 77, 0.99), rgba(59, 10, 10, 0.8)), url("slika4.jpg");
+    z-index: 1;
+}
+
+/* Make the content appear above the overlay */
+.storitve-left,
+.storitve-right,
+#storitve h2,
+#storitve p {
+    position: relative;
+    z-index: 2;
+}
+
+
+
+/* Optional: semi-transparent overlay for readability */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(255, 255, 255); /* adjust darkness for contrast */
+    z-index: -1; /* behind all content */
+}
+
+/* Celoten "O nas" container kot flex */
+#o-nas {
+    position: relative;              /* needed for layering content */
+    background-image: url('slika4.jpg'); /* your background image */
+    background-size: cover;          /* covers entire section */
+    background-position: center;     /* center the image */
+    background-repeat: no-repeat;
+    padding: 80px 40px;              /* keep spacing for content */
+    color: white;               
+    display: flex;
+    flex-wrap: wrap;             /* da se zlomi na mobilnih napravah */
+    align-items: center;         /* vertikalno poravnavo */
+    justify-content: space-between;
+    padding: 80px 40px;
+    
+    
+    gap: 40px;                   /* prostor med sliko in tekstom */
+    background-image: linear-gradient(rgba(59, 10, 10, 0.8), rgba(3, 21, 47, 0.99)), url("slika4.jpg");  /* ali druga barva ozadja, po želji */
+}
+
+/* Tekst na levi */
+#o-nas p {
+    flex: 1;
+    font-size: 1.2rem;          /* večji tekst */
+    line-height: 1.8;
+    color: #ffffff;
+    order: 1;                    /* vedno prvi v vrstnem redu */
+}
+
+/* Naslov večji */
+#o-nas h2 {
+    width: 100%;                 /* naslov čez cel container */
+    font-size: 2.5rem;           /* večji naslov */
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #ffffff;
+    text-align: left;
+}
+
+/* Slika na desni */
+#o-nas div {
+    flex: 1;
+    max-width: 500px;            /* omejimo širino slike */
+    order: 2;                    /* slika desno */
+    display: flex;
+    justify-content: flex-end;   /* slika na desni rob */
+}
+
+#o-nas div img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Mobilni prikaz */
+@media (max-width: 768px) {
+    #o-nas {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 40px 20px;
+    }
+
+    #o-nas div {
+        justify-content: center;
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    #o-nas p {
+        order: 2;
+    }
+
+    #o-nas h2 {
+        text-align: center;
+    }
+}
+
+#kontakt {
+    position: relative;              /* needed for layering content */
+
+    background-size: cover;          /* covers entire section */
+    background-position: center;     /* center the image */
+    background-repeat: no-repeat;
+                 /* keep spacing for content */
+    color: white;               
+    flex-wrap: wrap;             /* da se zlomi na mobilnih napravah */
+    align-items: center;         /* vertikalno poravnavo */
+    justify-content: space-between;
+    
+                   
+    background-image: linear-gradient(rgba(3, 21, 47, 0.99), rgba(59, 10, 10, 0.6)), url("slika9.webp");  /* ali druga barva ozadja, po želji */
+}
+
+
+/* Naslov večji */
+#kontakt h2 {
+    width: 100%;                 /* naslov čez cel container */
+    font-size: 2.5rem;           /* večji naslov */
+    font-weight: 700;
+    margin-bottom: 20px;
+   
+    color: #ffffff;
+    text-align: left;
+}
+
+#kontakt p {
+    width: 100%;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #ffffff;
+    text-align: left;
+    margin-bottom: 10px; /* ← this adds distance to the next element */
+}
+
+
+
+#sent {
+  display: none;
+}
+
+
+/* Style the inputs nicely */
+.form input,
+.form button {
+  display: block;       /* make each element a block so they stack */
+  margin: 8px auto;     /* small space between inputs, center horizontally */
+  padding: 8px;         /* padding inside inputs/buttons */
+  width: 250px;         /* adjust width */
+}
+
+/* Optional: style the button to match your link button */
+.form button {
+  background-color: #0c05d6;
+  color: rgb(13, 0, 43);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+::selection {
+    background: transparent;  /* no background color */
+    color: inherit;           /* keep text color */
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(22, 4, 90, 0.6);
+  z-index: 1000;
+}
+
+.popup-content {
+  background: #281fd43f;
+  width: 90%;
+  max-width: 400px;
+  margin: 10% auto;
+  padding: 25px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.form input,
+.form textarea,
+.form button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+#sent {
+  display: none;
+  margin-top: 15px;
+  color: #00ff88;
+  font-weight: bold;
+  text-align: center;
+}
